@@ -1,0 +1,26 @@
+{
+  "version": 4,
+  "routes": {
+    "/": {
+      "initialRevalidateSeconds": 60,
+      "initialExpireSeconds": 31536000,
+      "srcRoute": null,
+      "dataRoute": "/_next/data/t3EPWXpymN7rDQE4umOeQ/index.json",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    }
+  },
+  "dynamicRoutes": {},
+  "notFoundRoutes": [],
+  "preview": {
+    "previewModeId": "2e4bdb1344a9635cdb8d6886987725d4",
+    "previewModeSigningKey": "c3907d5afa44f70eec2fb26d6e5d270ff7a5af3170cb414fa76917b5b3436b2d",
+    "previewModeEncryptionKey": "4c5fa36c520017e08cf31e0c8633ca8eb224f058c8b46ffcd45864466b525579"
+  }
+}

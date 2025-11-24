@@ -1,0 +1,5 @@
+{
+  "/stories/[userId]": [
+    "static/chunks/pages/stories/[userId].js"
+  ]
+}
